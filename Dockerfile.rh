@@ -9,7 +9,7 @@ COPY . .
 RUN go build -o ct_server -mod=readonly -trimpath ./trillian/ctfe/ct_server
 
 # Install server
-FROM registry.access.redhat.com/ubi9/ubi-minimal@sha256:ad46a275b07f104fed21342bb7c84928d966aaf1d3dd280e384f734b6db8ad8d
+FROM registry.access.redhat.com/ubi9/ubi-minimal@sha256:7705cb0cb82a2a1cdc595a7aa4885069a2257de73ee036d6ee24dbadf80f3398
 
 # Create a non-root user and group with a home directory
 RUN groupadd -r appgroup && \
